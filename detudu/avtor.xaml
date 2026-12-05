@@ -1,0 +1,20 @@
+﻿<Window x:Class="detudu.avtor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:detudu"
+        mc:Ignorable="d"
+        Title="avtor" Height="450" Width="345">
+    <Window.Background>
+        <ImageBrush ImageSource="/1fW3kYm6qAE3z0mDXrnEJKJJDkitbiFDGpGUcQkequu8w32x6fBQnItFC7TrqhrCdAPeeQrCVjhpmFPHOKNHbKy7.jpg"/>
+    </Window.Background>
+    <Grid>
+        <Button Content="Let's go" HorizontalAlignment="Center" Margin="0,359,0,0" VerticalAlignment="Top" Height="45" Width="120" Click="Button_Click"/>
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="64,263,0,0" VerticalAlignment="Top" Background="#FF989898" Foreground="#FFF90000"/>
+        <Label Content="Пароль" HorizontalAlignment="Left" Margin="244,263,0,0" VerticalAlignment="Top" Background="#FF989898" Foreground="#FF1300F9"/>
+        <TextBox x:Name="log1" HorizontalAlignment="Left" Margin="35,324,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="80" Height="18"/>
+        <TextBox x:Name="log2" HorizontalAlignment="Left" Margin="225,324,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="80"  Height="18"/>
+
+    </Grid>
+</Window>

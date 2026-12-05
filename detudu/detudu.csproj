@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="1fW3kYm6qAE3z0mDXrnEJKJJDkitbiFDGpGUcQkequu8w32x6fBQnItFC7TrqhrCdAPeeQrCVjhpmFPHOKNHbKy7.jpg" />
+    <None Remove="aeb0daa8-f0e3-4636-b5bf-7d16320d8b1e.png" />
+    <None Remove="images %2818%29.jpg" />
+    <None Remove="Безымянный.png" />
+    <None Remove="Безымянный12.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
+    <PackageReference Include="MySqlConnector" Version="3.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="1fW3kYm6qAE3z0mDXrnEJKJJDkitbiFDGpGUcQkequu8w32x6fBQnItFC7TrqhrCdAPeeQrCVjhpmFPHOKNHbKy7.jpg" />
+    <Resource Include="images (18).jpg" />
+    <Resource Include="Безымянный.png" />
+    <Resource Include="Безымянный12.png" />
+  </ItemGroup>
+
+</Project>

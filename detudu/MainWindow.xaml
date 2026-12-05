@@ -1,0 +1,35 @@
+﻿<Window x:Class="detudu.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:detudu"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="560" Width="845" Icon="/Безымянный.png">
+    <Window.Background>
+        <ImageBrush ImageSource="/Безымянный12.png"/>
+    </Window.Background>
+    <Grid Margin="0,0,0,4">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="77*"/>
+            <ColumnDefinition Width="24*"/>
+            <ColumnDefinition Width="68*"/>
+        </Grid.ColumnDefinitions>
+        <Button Content="➕" HorizontalAlignment="Left" Margin="275,476,0,0" VerticalAlignment="Top" Height="36" Width="45" FontSize="24" Grid.Column="2" Click="Button_Click_1"/>
+        <Button Content="🗑️" HorizontalAlignment="Left" Margin="22,476,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="24" Click="Button_Click"/>
+        <DataGrid x:Name="tabl" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="22,19,-23,347" Grid.ColumnSpan="3" Foreground="Red" Background="#00000000" BorderBrush="{x:Null}" AreRowDetailsFrozen="True" CellEditEnding="TasksDataGrid_CellEditEnding" RowBackground="#00000000">
+            <DataGrid.ColumnHeaderStyle>
+                <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Background" Value="Transparent"/>
+                </Style>
+            </DataGrid.ColumnHeaderStyle>
+            <DataGrid.RowHeaderStyle>
+                <Style TargetType="DataGridRowHeader">
+                    <Setter Property="Background" Value="Transparent"/>
+                </Style>
+            </DataGrid.RowHeaderStyle>
+        </DataGrid>
+        <Button x:Name="Abut" Content="Админ Панель" HorizontalAlignment="Left" Margin="355,474,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.379,-2.253" Height="30" Width="90" Grid.ColumnSpan="2" Click="Abut_Click" Visibility="Hidden"/>
+
+    </Grid>
+</Window>
