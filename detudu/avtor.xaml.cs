@@ -29,9 +29,9 @@ namespace detudu
 
             if (App.CheckLogin(log, pass))
             {
-                //MainWindow main = new MainWindow();
-                //main.Show();
-                //this.Close();
+                MainWindow main = new MainWindow();
+                main.Show();
+                this.Close();
                 MessageBox.Show("Вы успешно авторизовались");
             }
             else
