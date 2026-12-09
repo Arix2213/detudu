@@ -104,8 +104,8 @@ namespace detudu
 
         private void Abut_Click(object sender, RoutedEventArgs e)
         {
-            //adminWindow adminmain = new adminWindow();
-            //adminmain.Show();
+            adminWindow adminmain = new adminWindow();
+            adminmain.Show();
             MessageBox.Show("Выполнен вход в админ панель");
         }
     }
